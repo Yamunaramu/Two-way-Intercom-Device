@@ -57,6 +57,4 @@ The hardware prototype was successfully implemented and tested. Voice communicat
 - [Circuit Digest](https://circuitdigest.com/electronic-circuits/two-way-intercom-circuit-diagram)
 - [ElecCircuit](https://www.eleccircuit.com/mini-intercom-by-one-ic-op-amp/)
 
-## Documentation
 
-Refer to the [Documentation](Documentation/) folder for the academic project report.
